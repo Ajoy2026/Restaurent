@@ -1,0 +1,264 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+body{
+    background-color: #000000;
+}
+.container{
+    width: 1320px;
+    margin: auto;
+}
+.menu{
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+.menu{
+    display: flex;
+    justify-content: space-between;
+    padding: 35px 300px;
+}
+.menu ul{
+    display: flex;
+    gap: 50px;
+}
+.menu ul a{
+    color: #FFFFFF;
+}
+.menu ul a:hover{
+    color: #000000;
+}
+/* banner part */
+#imag{
+    width: 100%;
+    height: 1130px;
+    position: relative;
+    background-image: url("sea.jpg");
+}
+.banner-part{
+    position: absolute;
+    left: 298px;
+    bottom: 356px;
+}
+.banner-part p{
+    color: #FFC178;
+}
+.banner-part h1{
+    color: #FFFFFF;
+    font-size: 96px;
+    font-weight: bold;
+}
+.banner-part h3{
+   color: #FFFFFF;
+   font-size: 88px;
+   font-weight: 500;
+}
+/* banner part */
+
+/* about part */
+.about-part{
+    height: 826px;
+    display: flex;
+    margin: 35px 100px;
+    color: #FFFFFF;
+}
+.about-part img{
+    padding: 50px;
+}
+.about-part .words{
+    padding: 60px;
+}
+.words p{
+    color: #FBD784;
+    letter-spacing: 6px;
+    font-size: 18px;
+    font-weight: bold;
+}
+.words h2{
+    color: #FFFFFF;
+    font-size: 64px;
+    font-weight: bold;
+}
+.words p{
+    color: #ffffff77;
+    font-size: 14px;
+    font-weight: 100;
+    margin-top: 13px;
+}
+.words h5{
+    margin-top: 26px;
+    color: #FFC178;
+    font-size: 18px;
+    font-weight: bold;
+}
+/* bromo */
+.view{
+    margin: 35px 100px;
+    background-image: url("image2.jpg");
+}
+.view{
+    text-align: center;
+    padding: 500px 194px 33px 194px;
+}
+.view{
+    text-align: center;
+    padding: 550px 194px 33px 194px;
+}
+.view h6{
+    color: #FFC178;
+    letter-spacing: 6px;
+    font-size: 18px;
+    font-weight: bold;
+}
+.view h1{
+    color: #FFFFFF;
+    font-size: 64px;
+    font-weight: bold;
+}
+.view p{
+    color: #FFFFFF;
+    font-size: 15px;
+}
+.view h5{
+    margin-top: 26px;
+    color: #FFC178;
+    font-size: 18px;
+    font-weight: bold;
+}
+/*  image part */
+.images{
+    display: flex;
+    margin: 35px 100px;
+    justify-content: space-between;
+    padding-top: 50px;
+}
+.one{
+    width: 350px;
+    height: 400px;
+    background-image: url("Rectangle 16.png");
+}
+.one-content{
+    padding: 162px 50px 56px 50px;
+    text-align: center;
+    visibility: hidden;
+}
+.one-content h3{
+   color: #FFC178;
+   font-size: 18px;
+   font-weight: bold;
+}
+.one-content p{
+   color: #FFFFFF;
+   font-size: 14px;
+   font-weight: 100;
+}
+.one-content h4{
+   color: #FFA343;
+   font-size: 16px;
+   font-weight: bold;
+   margin-top: 25px;
+}
+.one:hover .one-content{
+    visibility: visible;
+}
+.two{
+    width: 350px;
+    height: 400px;
+    background-image: url("Group 21.png");
+}
+.two-content{
+    padding: 162px 50px 56px 50px;
+    text-align: center;
+    visibility: hidden;
+}
+.two-content h3{
+   color: #FFC178;
+   font-size: 18px;
+   font-weight: bold;
+}
+.two-content p{
+   color: #FFFFFF;
+   font-size: 14px;
+   font-weight: 100;
+}
+.two-content h4{
+   color: #FFA343;
+   font-size: 16px;
+   font-weight: bold;
+   margin-top: 25px;
+}
+.two:hover .two-content{
+    visibility: visible;
+}
+.three{
+    width: 350px;
+    height: 400px;
+    background-image: url("Rectangle 18.png");
+}
+.three-content{
+    padding: 162px 50px 56px 50px;
+    text-align: center;
+    visibility: hidden;
+}
+.three-content h3{
+   color: #FFC178;
+   font-size: 18px;
+   font-weight: bold;
+}
+.three-content p{
+   color: #FFFFFF;
+   font-size: 14px;
+   font-weight: 100;
+}
+.three-content h4{
+   color: #FFA343;
+   font-size: 16px;
+   font-weight: bold;
+   margin-top: 25px;
+}
+.three:hover .three-content{
+    visibility: visible;
+}
+/* images part */
+.culture{
+    display: flex;
+    margin: 35px 100px;
+    justify-content: space-between;
+    padding-top: 50px;
+}
+.culture-content{
+    padding: 30px;
+}
+.culture h6{
+    color: #FFC178;
+    letter-spacing: 6px;
+    font-size: 18px;
+    font-weight: bold;
+}
+.culture h2{
+    color: #FFFFFF;
+    font-size: 64px;
+    font-weight: bold;
+}
+.culture p{
+    color: #FFFFFF;
+    font-size: 15px;
+}
+.culture h5{
+    margin-top: 26px;
+    color: #FFC178;
+    font-size: 18px;
+    font-weight: bold;
+}
+/* footer part */

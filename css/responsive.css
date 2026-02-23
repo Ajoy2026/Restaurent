@@ -1,0 +1,58 @@
+@media (max-width : 576px) {
+    .banner-content h1 {
+    font-size: 40px;
+    }
+    banner-content h1 span {
+    font-weight: 700;
+   }
+   button.btn.btn-danger {
+    padding: 12px 28px;
+    font-size: 14px;
+   }
+   #insta-work {
+    margin: 70px 0px;
+   }
+   .secHead {
+    width: 100%;
+   }
+   .secHead h2{
+    font-size: 30px;
+   }
+   .secHead p{
+    width: 431px;
+    font-size: 12px;
+   }
+   section#insta-work .row{
+    gap: 30px;
+   }
+   .vedio-play img{
+    width: 100%;
+  }
+  .pump-work-part .row{
+    gap: 30px;
+  }
+  #instagram-part{
+    margin: 70px 0px;
+  }
+    section#instagram-part .row{
+    gap: 30px;
+   }
+   #customer-part {
+    margin: 70px 0px;
+   }
+    section#customer-part .row{
+    gap: 30px;
+   }
+   #need-part{
+    margin: 70px 0px;
+   }
+    section#need-part .row{
+    gap: 30px;
+   }
+   #footer-part{
+    margin: 70px 0px;
+   }
+   section#footer-part .row{
+    gap: 30px;
+   }
+}
