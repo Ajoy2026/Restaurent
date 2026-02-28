@@ -12,10 +12,14 @@
 
 @utility container{
    @apply mx-auto
+
+}
+@utility container{
+   @apply px-5 lg:px-0
 }
 
 @utility btn {
-   @apply py-5 px-12.5 bg-white text-black rounded-full text-xl font-bold
+   @apply py-4 lg:py-5 lg:px-12.5 px-21 block   bg-white text-black rounded-full text-xl font-bold
 }
 @theme {
    --animate-pulse: pulse 2s linear infinite;
